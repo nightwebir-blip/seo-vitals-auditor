@@ -1,0 +1,17 @@
+{
+  "name": "seo-vitals-auditor",
+  "version": "1.1.0",
+  "description": "Zero-dependency Node.js CLI for technical SEO audits, metadata checks, JSON-LD validation, and TTFB measurement.",
+  "type": "module",
+  "bin": {
+    "seo-audit": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Mohammad Kermani",
+  "license": "MIT"
+}
